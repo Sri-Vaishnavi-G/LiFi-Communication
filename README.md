@@ -1,4 +1,4 @@
-# Text Data Transfer Using Li-Fi Communication (PC to LCD)
+# Li-Fi Communication (PC to LCD)
 
 ![Status](https://img.shields.io/badge/Status-Completed%20Prototype-brightgreen)
 ![Platform](https://img.shields.io/badge/Platform-Dual%20Arduino%20Uno%20R3-00979D?logo=arduino&logoColor=white)
