@@ -112,4 +112,4 @@ Traditional Radio Frequency (RF) wireless systems face spectrum congestion, elec
 
 ## Contributors
 - **Gottumukkala Sri Vaishnavi** ([@Sri-Vaishnavi-G](https://github.com/Sri-Vaishnavi-G)) — Hardware assembly, MOSFET/LM358 circuit integration, firmware, and documentation
-- **Sri Vidya** ([@Srividya1089](https://github.com/Srividya1089)) — Hardware assembly and testing
+- **Varikuppala Srividya** ([@Srividya1089](https://github.com/Srividya1089)) — Hardware assembly and testing
